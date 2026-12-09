@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d18">
+<meta name="description" content="Vértice AI: consulta la biblioteca tecnológica y conecta un modelo local de Ollama.">
+<title>Vértice AI | Vértice Digital</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="ai.css">
+</head>
+<body>
+<div class="topline"><span>VÉRTICE DIGITAL</span><span class="topline-note">VÉRTICE LAB · INTELIGENCIA ARTIFICIAL</span><span class="live-dot">● LABORATORIO</span></div>
+<header class="header"><a class="brand" href="index.html"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><nav class="ai-nav"><a href="index.html">← Volver al portal</a><a href="asistente.html">Asistente PC</a></nav></header>
+<main class="ai-page">
+<section class="ai-hero"><span class="eyebrow">VÉRTICE LAB / CONOCIMIENTO + IA LOCAL</span><h1>Una pregunta puede<br>abrir <em>todo un universo.</em></h1><p>Busca en la biblioteca editorial de Vértice Digital o conecta Ollama para conversar con un modelo que se ejecuta en tu propio computador.</p><div class="ai-status"><span class="status-dot" id="statusDot"></span><span id="statusText">Modo biblioteca disponible · Ollama sin comprobar</span></div></section>
+<section class="ai-workspace">
+<div class="ai-search-panel"><div class="panel-kicker">01 / BIBLIOTECA VÉRTICE</div><h2>Buscar conocimiento</h2><p>Encuentra guías y explicaciones guardadas en este sitio.</p><form id="knowledgeForm"><label for="knowledgeQuery">¿Qué quieres aprender?</label><div class="query-row"><input id="knowledgeQuery" type="search" placeholder="Ej. ¿Qué tarjeta gráfica necesito para jugar?" required><button type="submit">Buscar ↗</button></div></form><div id="knowledgeResults" class="knowledge-results"><p class="muted">Escribe una consulta para explorar los artículos.</p></div></div>
+<div class="ai-chat-panel"><div class="panel-kicker">02 / MODELO LOCAL</div><h2>Conversar con Ollama</h2><p>El modelo se ejecuta en tu PC. No enviamos la conversación a una IA externa.</p><div class="ollama-settings"><label for="ollamaModel">Modelo instalado</label><input id="ollamaModel" value="qwen2.5:1.5b" autocomplete="off"><label for="ollamaUrl">Dirección de Ollama</label><input id="ollamaUrl" value="http://localhost:11434" autocomplete="url"><button type="button" id="checkOllama" class="secondary-btn">Comprobar conexión</button></div><div id="chatLog" class="chat-log" aria-live="polite"><div class="chat-bubble assistant">Hola. Puedo ayudarte a entender informática, videojuegos y tecnología. Para responder con el modelo local, conecta Ollama primero.</div></div><form id="chatForm" class="chat-form"><input id="chatInput" placeholder="Escribe tu pregunta..." required><button type="submit" id="sendChat">Enviar ↗</button></form><p class="small-note">La IA puede equivocarse. Comprueba requisitos, precios, noticias y recomendaciones con fuentes oficiales.</p></div>
+</section>
+<section class="ai-disclosure"><h2>Qué hace y qué no hace esta versión</h2><div class="disclosure-grid"><article><b><span>✓</span> Biblioteca local</b><p>Busca entre artículos incluidos en Vértice Digital y abre sus fuentes enlazadas.</p></article><article><b><span>✓</span> Ollama opcional</b><p>Envía preguntas a un modelo que tú tengas instalado y ejecutándose localmente.</p></article><article><b><span>—</span> Sin búsqueda web en vivo</b><p>Esta versión no rastrea internet automáticamente ni verifica noticias recientes. Para eso habrá que añadir una herramienta de búsqueda y un backend seguro.</p></article><article><b><span>—</span> Sin WhatsApp conectado</b><p>La integración oficial requiere configuración de Meta, un webhook HTTPS y credenciales protegidas.</p></article></div></section>
+</main>
+<footer><a class="brand" href="index.html"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><span>© 2026 Vértice Digital · Laboratorio experimental</span><div><a href="index.html">Inicio</a><a href="asistente.html">Asistente PC</a></div></footer>
+<script src="articles-data.js"></script><script src="ai.js"></script>
+</body></html>

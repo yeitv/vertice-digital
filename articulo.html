@@ -16,6 +16,7 @@
       <h1 id="articleTitle">Cargando artículo...</h1><p class="article-summary" id="articleSummary"></p>
       <img id="articleImage" class="article-image" alt="" src="">
       <div class="article-body" id="articleBody"></div>
+      <section class="article-sources" id="articleSources" hidden><h2>Fuentes y recursos para profundizar</h2><ul id="sourceList"></ul><p class="source-note">Los enlaces llevan a documentación o recursos externos. Comprueba la fecha y versión de cada documento.</p></section>
       <div class="article-end"><span>VÉRTICE DIGITAL</span><span>APRENDE · EXPLORA · COMPARTE</span></div>
       <a class="btn-primary article-back" href="index.html#biblioteca">Explorar más artículos ↗</a>
     </article>
@@ -25,7 +26,7 @@
 <footer><a class="brand" href="index.html"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><span>© 2026 Vértice Digital · Proyecto independiente</span><div><a href="index.html#nosotros">Nosotros</a><a href="asistente.html">Asistente PC</a></div></footer>
 <script src="articles-data.js"></script><script>
 const params=new URLSearchParams(location.search);const id=params.get("id");const a=(window.VERTICE_ARTICLES||[]).find(x=>x.id===id);
-if(a){document.title=a.title+" | Vértice Digital";document.getElementById("articleCategory").textContent=a.cat.toUpperCase();document.getElementById("articleTitle").textContent=a.title;document.getElementById("articleSummary").textContent=a.summary;const img=document.getElementById("articleImage");img.src=a.img;img.alt=a.title;const body=document.getElementById("articleBody");a.body.split(/\n\n+/).forEach(p=>{const el=document.createElement("p");el.textContent=p;body.appendChild(el);});}
+if(a){document.title=a.title+" | Vértice Digital";document.getElementById("articleCategory").textContent=a.cat.toUpperCase();document.getElementById("articleTitle").textContent=a.title;document.getElementById("articleSummary").textContent=a.summary;const img=document.getElementById("articleImage");img.src=a.img;img.alt=a.title;const body=document.getElementById("articleBody");a.body.split(/\n\n+/).forEach(p=>{const el=document.createElement("p");el.textContent=p;body.appendChild(el);});if(Array.isArray(a.links)&&a.links.length){const section=document.getElementById("articleSources"),list=document.getElementById("sourceList");a.links.forEach(source=>{try{const url=new URL(source.url);if(!["https:","http:"].includes(url.protocol))return;const li=document.createElement("li"),link=document.createElement("a");link.href=url.href;link.textContent=source.label;link.target="_blank";link.rel="noopener noreferrer";li.appendChild(link);list.appendChild(li);}catch(e){}});section.hidden=!list.children.length;}}
 else{document.getElementById("articleTitle").textContent="No encontramos este artículo";document.getElementById("articleSummary").textContent="Puede que el enlace esté incompleto o que el contenido haya cambiado.";document.getElementById("articleImage").remove();}
 </script>
 </body></html>
