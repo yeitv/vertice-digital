@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vértice Digital: tecnología, gaming, inteligencia artificial y curiosidades explicadas de forma sencilla.">
+  <title>Vértice Digital | Tecnología, gaming e ideas</title>
+  <link rel="canonical" href="https://TU-SITIO.netlify.app/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">V</span> VÉRTICE<span>DIGITAL</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a href="#inicio">Inicio</a><a href="#articulos">Artículos</a><a href="#categorias">Categorías</a><a href="#nosotros">Nosotros</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">IDEAS QUE MUEVEN EL FUTURO</p>
+        <h1>El mundo digital,<br><span>desde otro ángulo.</span></h1>
+        <p class="hero-text">Descubre tecnología, gaming, inteligencia artificial y curiosidades explicadas de forma clara.</p>
+        <a class="primary-btn" href="#articulos">Explorar artículos <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orb"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-v">V.</div><div class="tag tag-top">TECNOLOGÍA</div><div class="tag tag-bottom">NUEVAS IDEAS / 2026</div></div>
+    </section>
+    <section class="section" id="articulos">
+      <div class="section-heading"><div><p class="eyebrow">LECTURAS RECIENTES</p><h2>Explora lo digital</h2></div><div class="search-wrap"><input id="searchInput" type="search" placeholder="Buscar artículos..." aria-label="Buscar artículos"></div></div>
+      <div class="filters" id="filters"><button class="active" data-filter="Todos">Todos</button><button data-filter="Tecnología">Tecnología</button><button data-filter="Gaming">Gaming</button><button data-filter="IA">Inteligencia artificial</button><button data-filter="Curiosidades">Curiosidades</button></div>
+      <div class="article-grid" id="articleGrid"></div>
+    </section>
+    <section class="category-section" id="categorias"><p class="eyebrow">NUESTROS TEMAS</p><h2>Un punto de encuentro<br>para la curiosidad.</h2><div class="category-grid"><article><b>01</b><h3>Tecnología</h3><p>Dispositivos, innovación y herramientas que transforman el día a día.</p></article><article><b>02</b><h3>Gaming</h3><p>Videojuegos, hardware, experiencias y cultura gamer.</p></article><article><b>03</b><h3>Inteligencia artificial</h3><p>Explicaciones y usos prácticos de una tecnología en evolución.</p></article><article><b>04</b><h3>Curiosidades</h3><p>Ideas sorprendentes y conocimientos para mirar distinto.</p></article></div></section>
+    <section class="about" id="nosotros"><div><p class="eyebrow">SOBRE VÉRTICE DIGITAL</p><h2>La curiosidad<br>no tiene límites.</h2></div><p>Vértice Digital es un espacio independiente para aprender, descubrir y conversar sobre el universo digital. Nuestro objetivo es convertir temas complejos en contenidos útiles y fáciles de entender.</p></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">V</span> VÉRTICE<span>DIGITAL</span></a><p>© 2026 Vértice Digital. Contenido original y en construcción.</p><a href="mailto:contacto@verticedigital.example">Contacto</a></footer>
+  <div class="modal" id="articleModal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Cerrar">×</button><p class="eyebrow" id="modalCategory"></p><h2 id="modalTitle"></h2><p id="modalBody"></p></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
