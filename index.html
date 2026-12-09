@@ -23,7 +23,7 @@
     <a class="brand" href="#inicio" aria-label="Vértice Digital, inicio"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
     <nav id="mainNav">
-      <a href="#actualidad">Actualidad</a><a href="#inteligencia-artificial">Inteligencia artificial</a><a href="#tecnologia">Tecnología</a><a href="#gaming">Gaming</a><a href="#guias">Guías</a>
+      <a href="#actualidad">Actualidad</a><a href="#inteligencia-artificial">Inteligencia artificial</a><a href="#tecnologia">Tecnología</a><a href="#gaming">Gaming</a><a href="#guias">Guías</a><a href="asistente.html">Asistente PC</a>
     </nav>
     <a class="header-cta" href="#newsletter">Explorar <span>↗</span></a>
   </header>
@@ -92,6 +92,11 @@
       <p class="empty-state" id="emptyState" hidden>No encontramos resultados. Prueba con otra palabra.</p>
     </section>
 
+    <section class="assistant-promo">
+      <div class="assistant-orb">✳</div>
+      <div><span class="eyebrow">VÉRTICE LAB / HERRAMIENTA INTERACTIVA</span><h2>¿Tu PC necesita una puesta a punto?</h2><p>Cuéntanos qué equipo tienes y qué problema notas. Recibe una ruta de optimización clara y segura.</p></div>
+      <a href="asistente.html" class="btn-primary">Probar asistente <b>↗</b></a>
+    </section>
     <section class="sources-band">
       <div><span class="eyebrow">INVESTIGACIÓN Y TENDENCIAS</span><h2>Contenido conectado<br>con lo que la gente busca.</h2><p>Seguimos tendencias de búsqueda y fuentes oficiales para elegir temas; las tendencias no sustituyen la verificación editorial.</p></div>
       <a href="https://trends.google.com/trending?geo=CO&hl=es" target="_blank" rel="noopener">Explorar Google Trends Colombia <b>↗</b></a>
@@ -101,9 +106,9 @@
     <section class="newsletter" id="newsletter"><div><span class="eyebrow">NO TE PIERDAS LO NUEVO</span><h2>Siempre hay algo<br><em>por descubrir.</em></h2></div><p>Estamos preparando nuevas guías y artículos. Vuelve pronto para descubrir las próximas publicaciones.</p></section>
   </main>
 
-  <footer><a class="brand" href="#inicio"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><span>© 2026 Vértice Digital · Proyecto independiente</span><div><a href="#nosotros">Nosotros</a><a href="mailto:contacto@verticedigital.example">Contacto</a></div></footer>
+  <footer><a class="brand" href="#inicio"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><span>© 2026 Vértice Digital · Proyecto independiente</span><div><a href="#nosotros">Nosotros</a><a href="asistente.html">Asistente PC</a><a href="mailto:contacto@verticedigital.example">Contacto</a></div></footer>
 
   <div class="modal" id="articleModal" aria-hidden="true"><div class="modal-backdrop" id="modalBackdrop"></div><article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Cerrar artículo">×</button><span class="tag" id="modalCategory"></span><h2 id="modalTitle"></h2><p class="modal-summary" id="modalSummary"></p><div class="modal-body" id="modalBody"></div><div class="modal-footer">VÉRTICE DIGITAL <span>·</span> APRENDE / EXPLORA / COMPARTE</div></article></div>
-  <script src="script.js"></script>
+  <script src="articles-data.js"></script><script src="script.js"></script>
 </body>
 </html>

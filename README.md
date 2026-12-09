@@ -1,17 +1,17 @@
-# Vértice Digital — versión ampliada
+# Vértice Digital — portal ampliado
 
-Portal responsive de tecnología, IA, gaming y guías prácticas. Incluye 12 artículos iniciales, filtros, búsqueda, ventanas de lectura, secciones editoriales y metadatos básicos.
+Incluye portada editorial, artículos con páginas individuales (`articulo.html?id=...`), biblioteca con búsqueda y filtros, y el Asistente Vértice PC (`asistente.html`).
 
-## Publicar cambios
+## Publicar en GitHub + Netlify
 1. Descomprime el ZIP.
-2. En tu repositorio GitHub, abre **Add file → Upload files**.
-3. Sube y reemplaza los archivos de la raíz (`index.html`, `styles.css`, `script.js`, `robots.txt`, `sitemap.xml`, `README.md` y `favicon.svg`).
-4. Pulsa **Commit changes**. Netlify desplegará los cambios automáticamente si el repositorio está conectado.
-5. Cuando tengas la URL final, reemplaza `TU-SITIO.netlify.app` en `index.html`, `robots.txt` y `sitemap.xml` por tu dirección real.
-6. Cambia `contacto@verticedigital.example` por un correo público que controles.
+2. En GitHub abre el repositorio `vertice-digital` → **Add file → Upload files**.
+3. Sube los archivos y carpetas de esta entrega a la raíz y reemplaza los anteriores.
+4. Pulsa **Commit changes**. Netlify publicará automáticamente al detectar el commit.
+5. Sustituye `TU-SITIO.netlify.app` en `index.html`, `robots.txt` y `sitemap.xml` por tu URL real.
+6. Sustituye `contacto@verticedigital.example` por un correo público que controles.
 
-## Imágenes
-Las fotografías están enlazadas desde Unsplash y necesitan conexión a internet para cargarse. Revisa las condiciones de uso de cada imagen antes de reutilizarla fuera de este proyecto.
+## Asistente PC
+La herramienta ofrece recomendaciones locales basadas en las respuestas del visitante. No escanea el equipo ni es una IA generativa conectada a internet. Para integrar un modelo real, utiliza una función backend (por ejemplo Netlify Functions) y guarda la clave API como variable de entorno; nunca la pongas en `assistant.js` ni en archivos públicos.
 
-## Importante antes de monetizar
-Los artículos son una base inicial y deben revisarse, ampliarse con experiencia propia y actualizarse con fuentes fiables. Añade páginas completas de privacidad, contacto y aviso de cookies si corresponde. No copies artículos de terceros. La publicación no garantiza indexación ni aprobación de anuncios.
+## Imágenes y contenido
+Las imágenes se cargan desde Unsplash y requieren internet. Los artículos son contenido inicial que debes revisar, ampliar y actualizar con fuentes fiables y experiencia propia. No se garantiza indexación ni aprobación para monetización.

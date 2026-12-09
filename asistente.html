@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d18"><meta name="description" content="Asistente Vértice: recomendaciones prácticas para mejorar el rendimiento y mantenimiento de tu PC."><title>Asistente PC | Vértice Digital</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assistant.css"></head>
+<body>
+<div class="topline"><span>VÉRTICE DIGITAL</span><span class="topline-note">VÉRTICE LAB · DIAGNÓSTICO DE PC</span><span class="live-dot">● SISTEMA ACTIVO</span></div>
+<header class="header"><a class="brand" href="index.html"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><nav><a href="index.html#actualidad">Actualidad</a><a href="index.html#tecnologia">Tecnología</a><a href="index.html#guias">Guías</a></nav><a class="header-cta" href="index.html">← Volver al portal</a></header>
+<main class="assistant-page">
+<section class="assistant-hero"><div class="assistant-icon">✳</div><div><div class="eyebrow">VÉRTICE LAB / PC OPTIMIZER</div><h1>Tu PC, <em>en su mejor versión.</em></h1><p>Cuéntanos cómo es tu computador y qué está pasando. Prepararemos una guía de optimización adaptada a tu caso.</p></div></section>
+<div class="assistant-layout">
+<section class="diagnostic-panel">
+<div class="panel-heading"><span class="status-dot"></span><div><b>DIAGNÓSTICO DEL EQUIPO</b><small>Completa los datos para generar recomendaciones</small></div><span class="panel-code">VD / 001</span></div>
+<form id="pcForm">
+<div class="form-grid">
+<label>¿Qué sistema usas?<select id="os"><option value="Windows 11">Windows 11</option><option value="Windows 10">Windows 10</option><option value="Linux">Linux</option><option value="Otro">Otro / No sé</option></select></label>
+<label>¿Cuánta memoria RAM tienes?<select id="ram"><option value="4">4 GB o menos</option><option value="8" selected>8 GB</option><option value="16">16 GB</option><option value="32">32 GB o más</option><option value="unknown">No lo sé</option></select></label>
+<label>¿Qué almacenamiento tiene?<select id="disk"><option value="hdd">Disco duro HDD</option><option value="ssd">SSD</option><option value="both">SSD + HDD</option><option value="unknown">No lo sé</option></select></label>
+<label>¿Para qué usas principalmente el PC?<select id="use"><option value="daily">Estudio, navegación y oficina</option><option value="gaming">Videojuegos</option><option value="creative">Diseño, edición o programación</option><option value="mixed">Un poco de todo</option></select></label>
+<label class="wide">¿Cuál es el problema principal?<select id="problem"><option value="slow">Está lento en general</option><option value="startup">Tarda mucho en iniciar</option><option value="games">Los juegos van con pocos FPS</option><option value="heat">Se calienta o hace mucho ruido</option><option value="space">Me queda poco espacio</option><option value="none">Quiero prevenir y mantenerlo bien</option></select></label>
+<label class="wide">Procesador (opcional)<input id="cpu" type="text" placeholder="Ej. Intel Core i5-10400 / Ryzen 5 5600"></label>
+</div>
+<button class="btn-primary generate-btn" type="submit">Analizar mi PC <b>↗</b></button>
+<p class="privacy-note">El diagnóstico se procesa en esta página. No pedimos contraseñas ni datos personales.</p>
+</form>
+</section>
+<aside class="assistant-side"><div class="side-glow"></div><span class="eyebrow">ASISTENTE VÉRTICE</span><div class="orb-large">✳</div><h3>Optimización con criterio.</h3><p>Recomendaciones seguras, comprensibles y priorizadas. Sin programas milagrosos ni cambios peligrosos.</p><div class="side-meta"><span>DIAGNÓSTICO</span><b>LOCAL / INTERACTIVO</b></div><div class="side-meta"><span>ENFOQUE</span><b>RENDIMIENTO + SEGURIDAD</b></div></aside>
+</div>
+<section class="results" id="results" hidden aria-live="polite"><div class="results-heading"><div><div class="eyebrow">REPORTE GENERADO</div><h2>Tu ruta de optimización.</h2><p id="resultIntro"></p></div><button id="resetBtn" class="reset-btn">Nuevo diagnóstico ↻</button></div><div id="recommendations" class="recommendations"></div><div class="disclaimer">Nota: son recomendaciones generales basadas en los datos que ingresaste. No se ha escaneado físicamente tu computador. Haz copias de seguridad y evita modificar el registro o desactivar servicios esenciales.</div></section>
+<section class="assistant-help"><span class="eyebrow">¿NO SABES QUÉ COMPONENTES TIENES?</span><h2>Te ayudamos a encontrarlos.</h2><p>En Windows puedes pulsar <b>Ctrl + Shift + Esc</b> y abrir la pestaña Rendimiento para ver procesador, memoria y discos. También puedes abrir Configuración → Sistema → Acerca de.</p><a href="index.html#biblioteca">Ver más guías de tecnología ↗</a></section>
+</main>
+<footer><a class="brand" href="index.html"><span class="brand-symbol">V<span>.</span></span><span class="brand-name">VÉRTICE<small>DIGITAL</small></span></a><span>© 2026 Vértice Digital · Vértice Lab</span><div><a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a></div></footer>
+<script src="assistant.js"></script>
+</body></html>
